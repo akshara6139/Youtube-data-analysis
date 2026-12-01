@@ -29,6 +29,26 @@ The dataset contains approximately 227,000 YouTube trending video records with i
 - Category ID 10 recorded the highest total views and average engagement metrics.
 - CHANYEOL's "Tomorrow" MV had the highest like ratio among the unique videos analysed.
 
+## Visualisations
+
+### 1. Top Channels by Total Views
+![Top Channels by Views](top_channels_by_views.png)
+
+### 2. Average Views by Month
+![Average Views by Month](average_views_by_month.png)
+
+### 3. Monthly Engagement
+![Monthly Engagement](monthly_engagement.png)
+
+### 4. Total Views by Category
+![Views by Category](views_by_category.png)
+
+### 5. Views vs Likes
+![Views vs Likes](views_vs_likes.png)
+
+### 6. Correlation Heatmap
+![Correlation Heatmap](correlation_heatmap.png)
+
 ## Analysis & Visualisations
 The project includes:
 - Data cleaning and preprocessing
